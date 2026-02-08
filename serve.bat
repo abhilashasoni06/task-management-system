@@ -1,0 +1,3 @@
+@ECHO OFF
+ECHO Starting Laravel Server with PHP 8.3...
+"C:\php-8.3.29-Win32-vs16-x64\php.exe" artisan serve
